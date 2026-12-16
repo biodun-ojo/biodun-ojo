@@ -55,6 +55,7 @@ I just love writing code and building projects.
 <img src="https://cdn.simpleicons.org/appwrite/FD366E" width="30" title='appwrite'/>
 <img src="https://cdn.simpleicons.org/express/000000" width="30" title='express'/>
 <img src="https://cdn.simpleicons.org/fastapi/009688" width="30" title='fastapi'/>
+<img src="https://cdn.simpleicons.org/docker" width="30" title='docker'/>
 <img src="https://cdn.simpleicons.org/mongodb/47A248" width="30" title='mongodb'/>
 <img src="https://cdn.simpleicons.org/git/F03C2E" width="30" title='git'/>
 <img src="https://cdn.simpleicons.org/github/181717" width="30" title='github'/>
@@ -66,6 +67,6 @@ I just love writing code and building projects.
 <img src="https://cdn.simpleicons.org/npm/CB3837" width="30" title='npm'/>
 <img src="https://cdn.simpleicons.org/render/000000" width="30" title='render'/>
 <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="30" title='postgresql'/>
- <img src="https://cdn.simpleicons.org/neon/34D59A" width="30" title='neon'/>
-<!-- <img src="https://cdn.simpleicons.org/socketdotio/#010101" width="40" title='socket io'/> -->
+<img src="https://cdn.simpleicons.org/neon/34D59A" width="30" title='neon'/>
+
 </div>
